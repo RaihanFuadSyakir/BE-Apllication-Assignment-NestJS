@@ -31,6 +31,32 @@
 $ npm install
 ```
 
+## Prisma Setup
+
+This project uses Prisma as the ORM. Follow these steps to set up Prisma:
+
+1. Initialize Prisma (if not already done):
+```bash
+$ npx prisma init
+```
+
+2. Configure your database connection in the `.env` file (see `.example.env` for reference)
+
+3. Generate Prisma client:
+```bash
+$ npx prisma generate
+```
+
+4. Push the schema to your database:
+```bash
+$ npx prisma db push
+```
+
+5. Run database migrations (if any):
+```bash
+$ npx prisma db migrate dev
+```
+
 ## Compile and run the project
 
 ```bash
