@@ -1,0 +1,2 @@
+-- AlterTable
+ALTER TABLE "PurchaseRecord" ADD COLUMN     "purchaseDate" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP;
